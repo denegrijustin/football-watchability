@@ -16,14 +16,14 @@
     "dateValid": true,
     "neutralSite": false,
     "conferenceCompetition": true,
-    "boxscoreAvailable": false,
+    "boxscoreAvailable": true,
     "commentaryAvailable": false,
-    "liveAvailable": false,
+    "liveAvailable": true,
     "onWatchESPN": false,
-    "recent": false,
-    "wallclockAvailable": false,
-    "boxscoreSource": "none",
-    "playByPlaySource": "none",
+    "recent": true,
+    "wallclockAvailable": true,
+    "boxscoreSource": "full",
+    "playByPlaySource": "full",
     "competitors": [
      {
       "id": "48",
@@ -212,6 +212,15 @@
         }
        ]
       },
+      "score": "0",
+      "linescores": [
+       {
+        "displayValue": "0"
+       },
+       {
+        "displayValue": "0"
+       }
+      ],
       "record": [
        {
         "type": "total",
@@ -224,6 +233,7 @@
         "displayValue": "4-3"
        }
       ],
+      "timeoutsUsed": 0,
       "possession": false
      },
      {
@@ -413,6 +423,15 @@
         }
        ]
       },
+      "score": "7",
+      "linescores": [
+       {
+        "displayValue": "7"
+       },
+       {
+        "displayValue": "0"
+       }
+      ],
       "record": [
        {
         "type": "total",
@@ -425,19 +444,25 @@
         "displayValue": "6-1"
        }
       ],
-      "possession": false
+      "timeoutsUsed": 0,
+      "possession": true
      }
     ],
     "status": {
+     "displayClock": "14:16",
+     "period": 2,
      "type": {
-      "id": "1",
-      "name": "STATUS_SCHEDULED",
-      "state": "pre",
+      "id": "2",
+      "name": "STATUS_IN_PROGRESS",
+      "state": "in",
       "completed": false,
-      "description": "Scheduled",
-      "detail": "Sat, November 28th at 3:30 PM EST",
-      "shortDetail": "11/28 - 3:30 PM EST"
-     }
+      "description": "In Progress",
+      "detail": "14:16 - 2nd Quarter",
+      "shortDetail": "14:16 - 2nd",
+      "statusPrimary": "14:16",
+      "statusSecondary": "2nd"
+     },
+     "displayPeriod": "2nd"
     },
     "broadcasts": [
      {
@@ -464,31 +489,56 @@
      "shortName": "CUSA",
      "midsizeName": "Conference USA"
     },
-    "boxscoreMinutes": false
+    "boxscoreMinutes": true
    }
   ],
   "links": [
    {
     "rel": [
-     "summary",
+     "live",
      "desktop",
      "event"
     ],
-    "href": "https://www.espn.com/college-football/game/_/gameId/401871062/jax-state-delaware",
+    "href": "https://www.espn.com/college-football/game?gameId=401871062",
     "text": "Gamecast",
-    "shortText": "Summary",
+    "shortText": "Gamecast",
     "isExternal": false,
     "isPremium": false
    },
    {
     "rel": [
-     "tickets",
-     "desktop"
+     "boxscore",
+     "desktop",
+     "event"
     ],
-    "href": "https://www.vividseats.com/delaware-blue-hens-football-tickets-delaware-stadium-11-28-2026--sports-ncaa-football/production/6781166?wsUser=717",
-    "text": "Tickets",
-    "shortText": "Tickets",
-    "isExternal": true,
+    "href": "https://www.espn.com/college-football/boxscore/_/gameId/401871062",
+    "text": "Box Score",
+    "shortText": "Box Score",
+    "isExternal": false,
+    "isPremium": false
+   },
+   {
+    "rel": [
+     "pbp",
+     "desktop",
+     "event"
+    ],
+    "href": "https://www.espn.com/college-football/playbyplay/_/gameId/401871062",
+    "text": "Play-by-Play",
+    "shortText": "Play-by-Play",
+    "isExternal": false,
+    "isPremium": false
+   },
+   {
+    "rel": [
+     "teamstats",
+     "desktop",
+     "event"
+    ],
+    "href": "https://www.espn.com/college-football/matchup?gameId=401871062",
+    "text": "Team Stats",
+    "shortText": "Team Stats",
+    "isExternal": false,
     "isPremium": false
    }
   ],
@@ -664,17 +714,6 @@
    ]
   }
  },
- "predictor": {
-  "header": "Matchup Predictor",
-  "homeTeam": {
-   "id": "48",
-   "gameProjection": "51.7"
-  },
-  "awayTeam": {
-   "id": "55",
-   "gameProjection": "48.3"
-  }
- },
  "pickcenter": [
   {
    "provider": {
@@ -696,16 +735,16 @@
      }
     ]
    },
-   "details": "DEL -2.5",
-   "overUnder": 58.5,
-   "spread": -2.5,
-   "overOdds": -102,
-   "underOdds": -118,
+   "details": "DEL -3",
+   "overUnder": 57.5,
+   "spread": -3,
+   "overOdds": -112,
+   "underOdds": -108,
    "awayTeamOdds": {
     "favorite": false,
     "underdog": true,
-    "moneyLine": 120,
-    "spreadOdds": -105,
+    "moneyLine": 124,
+    "spreadOdds": -115,
     "team": {
      "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/college-football/seasons/2026/teams/55?lang=en&region=us"
     },
@@ -715,8 +754,8 @@
    "homeTeamOdds": {
     "favorite": true,
     "underdog": false,
-    "moneyLine": -142,
-    "spreadOdds": -115,
+    "moneyLine": -148,
+    "spreadOdds": -105,
     "team": {
      "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/college-football/seasons/2026/teams/48?lang=en&region=us"
     },
@@ -779,7 +818,7 @@
       "desktop",
       "bets"
      ],
-     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35043819%3Foutcomes%3D0HC87304113N250_1",
+     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35043819%3Foutcomes%3D0HC87304113N300_1",
      "text": "Home Point Spread",
      "shortText": "Home Point Spread",
      "isExternal": true,
@@ -792,7 +831,7 @@
        "gameId": 401871062,
        "betSide": "none",
        "betType": "straight",
-       "betDetails": "Spread:DEL-2.5"
+       "betDetails": "Spread:DEL-3"
       }
      }
     },
@@ -803,7 +842,7 @@
       "desktop",
       "bets"
      ],
-     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35043819%3Foutcomes%3D0HC87304113P250_3",
+     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35043819%3Foutcomes%3D0HC87304113P300_3",
      "text": "Away Point Spread",
      "shortText": "Away Point Spread",
      "isExternal": true,
@@ -816,7 +855,7 @@
        "gameId": 401871062,
        "betSide": "none",
        "betType": "straight",
-       "betDetails": "Spread:JXST+2.5"
+       "betDetails": "Spread:JXST+3"
       }
      }
     },
@@ -827,7 +866,7 @@
       "desktop",
       "bets"
      ],
-     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35043819%3Foutcomes%3D0OU87304113O5850_1",
+     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35043819%3Foutcomes%3D0OU87304113O5750_1",
      "text": "Over Odds",
      "shortText": "Over Odds",
      "isExternal": true,
@@ -840,7 +879,7 @@
        "gameId": 401871062,
        "betSide": "over",
        "betType": "straight",
-       "betDetails": "Over:58.5"
+       "betDetails": "Over:57.5"
       }
      }
     },
@@ -851,7 +890,7 @@
       "desktop",
       "bets"
      ],
-     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35043819%3Foutcomes%3D0OU87304113U5850_3",
+     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35043819%3Foutcomes%3D0OU87304113U5750_3",
      "text": "Under Odds",
      "shortText": "Under Odds",
      "isExternal": true,
@@ -864,7 +903,7 @@
        "gameId": 401871062,
        "betSide": "under",
        "betType": "straight",
-       "betDetails": "Under:58.5"
+       "betDetails": "Under:57.5"
       }
      }
     },
@@ -876,7 +915,7 @@
       "bets"
      ],
      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35043819",
-     "text": "See More Odds",
+     "text": "See More Live Odds",
      "shortText": "Game",
      "isExternal": true,
      "isPremium": false,
@@ -897,7 +936,7 @@
     "shortDisplayName": "ML",
     "home": {
      "close": {
-      "odds": "-142",
+      "odds": "-148",
       "link": {
        "language": "en-US",
        "rel": [
@@ -925,11 +964,38 @@
      },
      "open": {
       "odds": "-115"
+     },
+     "live": {
+      "odds": "+127",
+      "link": {
+       "language": "en-US",
+       "rel": [
+        "home",
+        "desktop",
+        "bets",
+        "draftkings---live-odds"
+       ],
+       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35043819%3Foutcomes%3D0ML87457278_1",
+       "text": "Home Bet",
+       "shortText": "Home Bet",
+       "isExternal": true,
+       "isPremium": false,
+       "tracking": {
+        "campaign": "betting-integrations",
+        "tags": {
+         "league": "college-football",
+         "sport": "football",
+         "gameId": 401871062,
+         "betSide": "home",
+         "betType": "straight"
+        }
+       }
+      }
      }
     },
     "away": {
      "close": {
-      "odds": "+120",
+      "odds": "+124",
       "link": {
        "language": "en-US",
        "rel": [
@@ -957,6 +1023,33 @@
      },
      "open": {
       "odds": "-105"
+     },
+     "live": {
+      "odds": "-170",
+      "link": {
+       "language": "en-US",
+       "rel": [
+        "away",
+        "desktop",
+        "bets",
+        "draftkings---live-odds"
+       ],
+       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35043819%3Foutcomes%3D0ML87457278_3",
+       "text": "Away Bet",
+       "shortText": "Away Bet",
+       "isExternal": true,
+       "isPremium": false,
+       "tracking": {
+        "campaign": "betting-integrations",
+        "tags": {
+         "league": "college-football",
+         "sport": "football",
+         "gameId": 401871062,
+         "betSide": "away",
+         "betType": "straight"
+        }
+       }
+      }
      }
     }
    },
@@ -965,8 +1058,8 @@
     "shortDisplayName": "Spread",
     "home": {
      "close": {
-      "line": "-2.5",
-      "odds": "-115",
+      "line": "-3",
+      "odds": "-105",
       "link": {
        "language": "en-US",
        "rel": [
@@ -974,7 +1067,7 @@
         "desktop",
         "bets"
        ],
-       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35043819%3Foutcomes%3D0HC87304113N250_1",
+       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35043819%3Foutcomes%3D0HC87304113N300_1",
        "text": "Home Point Spread",
        "shortText": "Home Point Spread",
        "isExternal": true,
@@ -987,7 +1080,7 @@
          "gameId": 401871062,
          "betSide": "none",
          "betType": "straight",
-         "betDetails": "Spread:DEL-2.5"
+         "betDetails": "Spread:DEL-3"
         }
        }
       }
@@ -995,12 +1088,40 @@
      "open": {
       "line": "-1.5",
       "odds": "-105"
+     },
+     "live": {
+      "line": "+3.5",
+      "odds": "-133",
+      "link": {
+       "language": "en-US",
+       "rel": [
+        "homeSpread",
+        "desktop",
+        "bets"
+       ],
+       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35043819%3Foutcomes%3D0HC87457278P350_1",
+       "text": "Home Point Spread",
+       "shortText": "Home Point Spread",
+       "isExternal": true,
+       "isPremium": false,
+       "tracking": {
+        "campaign": "betting-integrations",
+        "tags": {
+         "league": "college-football",
+         "sport": "football",
+         "gameId": 401871062,
+         "betSide": "none",
+         "betType": "straight",
+         "betDetails": "Spread:DEL+3.5"
+        }
+       }
+      }
      }
     },
     "away": {
      "close": {
-      "line": "+2.5",
-      "odds": "-105",
+      "line": "+3",
+      "odds": "-115",
       "link": {
        "language": "en-US",
        "rel": [
@@ -1008,7 +1129,7 @@
         "desktop",
         "bets"
        ],
-       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35043819%3Foutcomes%3D0HC87304113P250_3",
+       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35043819%3Foutcomes%3D0HC87304113P300_3",
        "text": "Away Point Spread",
        "shortText": "Away Point Spread",
        "isExternal": true,
@@ -1021,7 +1142,7 @@
          "gameId": 401871062,
          "betSide": "none",
          "betType": "straight",
-         "betDetails": "Spread:JXST+2.5"
+         "betDetails": "Spread:JXST+3"
         }
        }
       }
@@ -1029,6 +1150,34 @@
      "open": {
       "line": "+1.5",
       "odds": "-115"
+     },
+     "live": {
+      "line": "-3.5",
+      "odds": "+100",
+      "link": {
+       "language": "en-US",
+       "rel": [
+        "awaySpread",
+        "desktop",
+        "bets"
+       ],
+       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35043819%3Foutcomes%3D0HC87457278N350_3",
+       "text": "Away Point Spread",
+       "shortText": "Away Point Spread",
+       "isExternal": true,
+       "isPremium": false,
+       "tracking": {
+        "campaign": "betting-integrations",
+        "tags": {
+         "league": "college-football",
+         "sport": "football",
+         "gameId": 401871062,
+         "betSide": "none",
+         "betType": "straight",
+         "betDetails": "Spread:JXST-3.5"
+        }
+       }
+      }
      }
     }
    },
@@ -1037,8 +1186,8 @@
     "shortDisplayName": "Total",
     "over": {
      "close": {
-      "line": "o58.5",
-      "odds": "-102",
+      "line": "o57.5",
+      "odds": "-112",
       "link": {
        "language": "en-US",
        "rel": [
@@ -1046,7 +1195,7 @@
         "desktop",
         "bets"
        ],
-       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35043819%3Foutcomes%3D0OU87304113O5850_1",
+       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35043819%3Foutcomes%3D0OU87304113O5750_1",
        "text": "Over Odds",
        "shortText": "Over Odds",
        "isExternal": true,
@@ -1059,7 +1208,7 @@
          "gameId": 401871062,
          "betSide": "over",
          "betType": "straight",
-         "betDetails": "Over:58.5"
+         "betDetails": "Over:57.5"
         }
        }
       }
@@ -1067,12 +1216,40 @@
      "open": {
       "line": "o57.5",
       "odds": "-110"
+     },
+     "live": {
+      "line": "o53.5",
+      "odds": "-116",
+      "link": {
+       "language": "en-US",
+       "rel": [
+        "over",
+        "desktop",
+        "bets"
+       ],
+       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35043819%3Foutcomes%3D0OU87457278O5350_1",
+       "text": "Over Odds",
+       "shortText": "Over Odds",
+       "isExternal": true,
+       "isPremium": false,
+       "tracking": {
+        "campaign": "betting-integrations",
+        "tags": {
+         "league": "college-football",
+         "sport": "football",
+         "gameId": 401871062,
+         "betSide": "over",
+         "betType": "straight",
+         "betDetails": "Over:53.5"
+        }
+       }
+      }
      }
     },
     "under": {
      "close": {
-      "line": "u58.5",
-      "odds": "-118",
+      "line": "u57.5",
+      "odds": "-108",
       "link": {
        "language": "en-US",
        "rel": [
@@ -1080,7 +1257,7 @@
         "desktop",
         "bets"
        ],
-       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35043819%3Foutcomes%3D0OU87304113U5850_3",
+       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35043819%3Foutcomes%3D0OU87304113U5750_3",
        "text": "Under Odds",
        "shortText": "Under Odds",
        "isExternal": true,
@@ -1093,7 +1270,7 @@
          "gameId": 401871062,
          "betSide": "under",
          "betType": "straight",
-         "betDetails": "Under:58.5"
+         "betDetails": "Under:57.5"
         }
        }
       }
@@ -1101,6 +1278,34 @@
      "open": {
       "line": "u57.5",
       "odds": "-110"
+     },
+     "live": {
+      "line": "u53.5",
+      "odds": "-115",
+      "link": {
+       "language": "en-US",
+       "rel": [
+        "under",
+        "desktop",
+        "bets"
+       ],
+       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35043819%3Foutcomes%3D0OU87457278U5350_3",
+       "text": "Under Odds",
+       "shortText": "Under Odds",
+       "isExternal": true,
+       "isPremium": false,
+       "tracking": {
+        "campaign": "betting-integrations",
+        "tags": {
+         "league": "college-football",
+         "sport": "football",
+         "gameId": 401871062,
+         "betSide": "under",
+         "betType": "straight",
+         "betDetails": "Under:53.5"
+        }
+       }
+      }
      }
     }
    },
@@ -1112,7 +1317,7 @@
      "bets"
     ],
     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35043819",
-    "text": "See More Odds",
+    "text": "See More Live Odds",
     "shortText": "Game",
     "isExternal": true,
     "isPremium": false,
@@ -1156,18 +1361,18 @@
    "images": []
   },
   "weather": {
-   "temperature": 55,
-   "highTemperature": 55,
-   "lowTemperature": 55,
-   "conditionId": "2",
-   "gust": 27,
+   "temperature": 54,
+   "highTemperature": 54,
+   "lowTemperature": 54,
+   "conditionId": "Sunny",
+   "gust": 11,
    "precipitation": 0,
    "link": {
     "language": "en-US",
     "rel": [
      "19713"
     ],
-    "href": "http://www.accuweather.com/en/us/delaware-stadium-de/19711/hourly-weather-forecast/209321_poi?day=1&hbhhour=15&lang=en-us",
+    "href": "http://www.accuweather.com/en/us/delaware-stadium-de/19711/current-weather/209321_poi?lang=en-us",
     "text": "Weather",
     "shortText": "Weather",
     "isExternal": true,
@@ -1785,8 +1990,8 @@
      "displayName": "Passing Yards",
      "leaders": [
       {
-       "displayValue": "204/295, 2,513 YDS, 23 TD, 4 INT",
-       "value": 2513,
+       "displayValue": "10/11, 69 YDS",
+       "value": 69,
        "athlete": {
         "id": "5153846",
         "uid": "s:20~l:23~a:5153846",
@@ -1824,10 +2029,10 @@
         }
        },
        "mainStat": {
-        "value": "2,513",
+        "value": "69",
         "label": "YDS"
        },
-       "summary": "204/295, 23 TD, 4 INT"
+       "summary": "10/11"
       }
      ]
     },
@@ -1836,8 +2041,8 @@
      "displayName": "Rushing Yards",
      "leaders": [
       {
-       "displayValue": "104 CAR, 477 YDS, 2 TD",
-       "value": 477,
+       "displayValue": "2 CAR, 29 YDS",
+       "value": 29,
        "athlete": {
         "id": "5086952",
         "uid": "s:20~l:23~a:5086952",
@@ -1875,10 +2080,10 @@
         }
        },
        "mainStat": {
-        "value": "477",
+        "value": "29",
         "label": "YDS"
        },
-       "summary": "104 CAR, 2 TD"
+       "summary": "2 CAR"
       }
      ]
     },
@@ -1887,16 +2092,16 @@
      "displayName": "Receiving Yards",
      "leaders": [
       {
-       "displayValue": "62 REC, 782 YDS, 5 TD",
-       "value": 782,
+       "displayValue": "2 REC, 28 YDS",
+       "value": 28,
        "athlete": {
-        "id": "5224764",
-        "uid": "s:20~l:23~a:5224764",
-        "guid": "f98de506-960f-3223-89f4-d6974932e344",
-        "lastName": "Wilson",
-        "fullName": "Sean Wilson",
-        "displayName": "Sean Wilson",
-        "shortName": "S. Wilson",
+        "id": "5157266",
+        "uid": "s:20~l:23~a:5157266",
+        "guid": "cb8fae96-ae89-3afc-aa6c-7cd1119dd10d",
+        "lastName": "Graves",
+        "fullName": "Bryson Graves",
+        "displayName": "Bryson Graves",
+        "shortName": "B. Graves",
         "links": [
          {
           "rel": [
@@ -1904,15 +2109,15 @@
            "desktop",
            "athlete"
           ],
-          "href": "https://www.espn.com/college-football/player/_/id/5224764/sean-wilson",
+          "href": "https://www.espn.com/college-football/player/_/id/5157266/bryson-graves",
           "text": "Player Card"
          }
         ],
         "headshot": {
-         "href": "https://a.espncdn.com/i/headshots/college-football/players/full/5224764.png",
-         "alt": "Sean Wilson"
+         "href": "https://a.espncdn.com/i/headshots/college-football/players/full/5157266.png",
+         "alt": "Bryson Graves"
         },
-        "jersey": "18",
+        "jersey": "0",
         "position": {
          "name": "Wide Receiver",
          "displayName": "Wide Receiver",
@@ -1926,10 +2131,10 @@
         }
        },
        "mainStat": {
-        "value": "782",
+        "value": "28",
         "label": "YDS"
        },
-       "summary": "62 REC, 5 TD"
+       "summary": "2 REC"
       }
      ]
     },
@@ -1938,16 +2143,16 @@
      "displayName": "Sacks",
      "leaders": [
       {
-       "displayValue": "5",
-       "value": 5,
+       "displayValue": "1",
+       "value": 1,
        "athlete": {
-        "id": "4838688",
-        "uid": "s:20~l:23~a:4838688",
-        "guid": "1da79e9f-f48a-3cfd-ba1d-bb5c41fcae85",
-        "lastName": "Matthews",
-        "fullName": "Blake Matthews",
-        "displayName": "Blake Matthews",
-        "shortName": "B. Matthews",
+        "id": "5296324",
+        "uid": "s:20~l:23~a:5296324",
+        "guid": "85cc8cc2-bd0a-325a-a9f6-83661eb6f938",
+        "lastName": "Gorham",
+        "fullName": "Brandon Gorham",
+        "displayName": "Brandon Gorham",
+        "shortName": "B. Gorham",
         "links": [
          {
           "rel": [
@@ -1955,19 +2160,19 @@
            "desktop",
            "athlete"
           ],
-          "href": "https://www.espn.com/college-football/player/_/id/4838688/blake-matthews",
+          "href": "https://www.espn.com/college-football/player/_/id/5296324/brandon-gorham",
           "text": "Player Card"
          }
         ],
         "headshot": {
-         "href": "https://a.espncdn.com/i/headshots/college-football/players/full/4838688.png",
-         "alt": "Blake Matthews"
+         "href": "https://a.espncdn.com/i/headshots/college-football/players/full/5296324.png",
+         "alt": "Brandon Gorham"
         },
-        "jersey": "10",
+        "jersey": "3",
         "position": {
-         "name": "Linebacker",
-         "displayName": "Linebacker",
-         "abbreviation": "LB"
+         "name": "Defensive End",
+         "displayName": "Defensive End",
+         "abbreviation": "DE"
         },
         "status": {
          "id": "1",
@@ -1977,7 +2182,7 @@
         }
        },
        "mainStat": {
-        "value": "5",
+        "value": "1",
         "label": "SACKS"
        },
        "summary": ""
@@ -1989,8 +2194,8 @@
      "displayName": "Tackles",
      "leaders": [
       {
-       "displayValue": "84",
-       "value": 84,
+       "displayValue": "5",
+       "value": 5,
        "athlete": {
         "id": "5153858",
         "uid": "s:20~l:23~a:5153858",
@@ -2028,10 +2233,10 @@
         }
        },
        "mainStat": {
-        "value": "84",
+        "value": "5",
         "label": "TOT"
        },
-       "summary": ""
+       "summary": "2 SOLO"
       }
      ]
     }
@@ -2085,8 +2290,8 @@
      "displayName": "Passing Yards",
      "leaders": [
       {
-       "displayValue": "199/294, 2,417 YDS, 19 TD, 9 INT",
-       "value": 2417,
+       "displayValue": "3/7, 49 YDS",
+       "value": 49,
        "athlete": {
         "id": "5122157",
         "uid": "s:20~l:23~a:5122157",
@@ -2124,10 +2329,10 @@
         }
        },
        "mainStat": {
-        "value": "2,417",
+        "value": "49",
         "label": "YDS"
        },
-       "summary": "199/294, 19 TD, 9 INT"
+       "summary": "3/7"
       }
      ]
     },
@@ -2136,8 +2341,8 @@
      "displayName": "Rushing Yards",
      "leaders": [
       {
-       "displayValue": "161 CAR, 892 YDS, 7 TD",
-       "value": 892,
+       "displayValue": "5 CAR, 17 YDS",
+       "value": 17,
        "athlete": {
         "id": "5122157",
         "uid": "s:20~l:23~a:5122157",
@@ -2175,10 +2380,10 @@
         }
        },
        "mainStat": {
-        "value": "892",
+        "value": "17",
         "label": "YDS"
        },
-       "summary": "161 CAR, 7 TD"
+       "summary": "5 CAR"
       }
      ]
     },
@@ -2187,16 +2392,16 @@
      "displayName": "Receiving Yards",
      "leaders": [
       {
-       "displayValue": "29 REC, 651 YDS, 5 TD",
-       "value": 651,
+       "displayValue": "1 REC, 26 YDS",
+       "value": 26,
        "athlete": {
-        "id": "5069231",
-        "uid": "s:20~l:23~a:5069231",
-        "guid": "f7561196-357c-328b-b6d8-cb8dc17ecf9c",
-        "lastName": "Johnson",
-        "fullName": "Deondre Johnson",
-        "displayName": "Deondre Johnson",
-        "shortName": "D. Johnson",
+        "id": "5160197",
+        "uid": "s:20~l:23~a:5160197",
+        "guid": "47e66b4f-83bc-31a8-8299-72174f59d6c2",
+        "lastName": "Cannon",
+        "fullName": "Darius Cannon",
+        "displayName": "Darius Cannon",
+        "shortName": "D. Cannon",
         "links": [
          {
           "rel": [
@@ -2204,15 +2409,15 @@
            "desktop",
            "athlete"
           ],
-          "href": "https://www.espn.com/college-football/player/_/id/5069231/deondre-johnson",
+          "href": "https://www.espn.com/college-football/player/_/id/5160197/darius-cannon",
           "text": "Player Card"
          }
         ],
         "headshot": {
-         "href": "https://a.espncdn.com/i/headshots/college-football/players/full/5069231.png",
-         "alt": "Deondre Johnson"
+         "href": "https://a.espncdn.com/i/headshots/college-football/players/full/5160197.png",
+         "alt": "Darius Cannon"
         },
-        "jersey": "11",
+        "jersey": "3",
         "position": {
          "name": "Wide Receiver",
          "displayName": "Wide Receiver",
@@ -2226,10 +2431,10 @@
         }
        },
        "mainStat": {
-        "value": "651",
+        "value": "26",
         "label": "YDS"
        },
-       "summary": "29 REC, 5 TD"
+       "summary": "1 REC"
       }
      ]
     },
@@ -2238,8 +2443,8 @@
      "displayName": "Sacks",
      "leaders": [
       {
-       "displayValue": "5",
-       "value": 5,
+       "displayValue": "1.5",
+       "value": 1.5,
        "athlete": {
         "id": "5150919",
         "uid": "s:20~l:23~a:5150919",
@@ -2277,7 +2482,7 @@
         }
        },
        "mainStat": {
-        "value": "5",
+        "value": "1.5",
         "label": "SACKS"
        },
        "summary": ""
@@ -2289,8 +2494,8 @@
      "displayName": "Tackles",
      "leaders": [
       {
-       "displayValue": "73",
-       "value": 73,
+       "displayValue": "3",
+       "value": 3,
        "athlete": {
         "id": "5081443",
         "uid": "s:20~l:23~a:5081443",
@@ -2328,10 +2533,10 @@
         }
        },
        "mainStat": {
-        "value": "73",
+        "value": "3",
         "label": "TOT"
        },
-       "summary": ""
+       "summary": "1 SOLO"
       }
      ]
     }
@@ -2356,44 +2561,94 @@
     },
     "statistics": [
      {
-      "name": "totalPointsPerGame",
-      "displayValue": "28.3",
-      "label": "Points Per Game"
+      "name": "firstDowns",
+      "displayValue": "4",
+      "value": 4,
+      "label": "1st Downs"
      },
      {
-      "name": "yardsPerGame",
-      "displayValue": "388.2",
+      "name": "thirdDownEff",
+      "displayValue": "1-3",
+      "value": 0.3333333333,
+      "label": "3rd down efficiency"
+     },
+     {
+      "name": "fourthDownEff",
+      "displayValue": "0-0",
+      "value": "-",
+      "label": "4th down efficiency"
+     },
+     {
+      "name": "totalYards",
+      "displayValue": "77",
+      "value": "-",
       "label": "Total Yards"
      },
      {
-      "name": "passingYardsPerGame",
-      "displayValue": "227.2",
-      "label": "Yards Passing"
+      "name": "netPassingYards",
+      "displayValue": "49",
+      "value": 49,
+      "label": "Passing"
      },
      {
-      "name": "rushingYardsPerGame",
-      "displayValue": "161.0",
-      "label": "Yards Rushing"
+      "name": "completionAttempts",
+      "displayValue": "3/7",
+      "value": "-",
+      "label": "Comp/Att"
      },
      {
-      "name": "totalPointsPerGameAllowed",
-      "displayValue": "20.6",
-      "label": "Points Allowed Per Game"
+      "name": "yardsPerPass",
+      "displayValue": "7.0",
+      "value": 7,
+      "label": "Yards per pass"
      },
      {
-      "name": "yardsPerGameAllowed",
-      "displayValue": "323.2",
-      "label": "Yards Allowed"
+      "name": "rushingYards",
+      "displayValue": "28",
+      "value": 28,
+      "label": "Rushing"
      },
      {
-      "name": "passingYardsPerGameAllowed",
-      "displayValue": "172.9",
-      "label": "Pass Yards Allowed"
+      "name": "rushingAttempts",
+      "displayValue": "11",
+      "value": 11,
+      "label": "Rushing Attempts"
      },
      {
-      "name": "rushingYardsPerGameAllowed",
-      "displayValue": "150.3",
-      "label": "Rush Yards Allowed"
+      "name": "yardsPerRushAttempt",
+      "displayValue": "2.5",
+      "value": 2.545,
+      "label": "Yards per rush"
+     },
+     {
+      "name": "totalPenaltiesYards",
+      "displayValue": "0-0",
+      "value": "-",
+      "label": "Penalties"
+     },
+     {
+      "name": "turnovers",
+      "displayValue": "1",
+      "value": "-",
+      "label": "Turnovers"
+     },
+     {
+      "name": "fumblesLost",
+      "displayValue": "1",
+      "value": 1,
+      "label": "Fumbles lost"
+     },
+     {
+      "name": "interceptions",
+      "displayValue": "0",
+      "value": 0,
+      "label": "Interceptions thrown"
+     },
+     {
+      "name": "possessionTime",
+      "displayValue": " 7:03",
+      "value": 423,
+      "label": "Possession"
      }
     ],
     "displayOrder": 1,
@@ -2415,44 +2670,94 @@
     },
     "statistics": [
      {
-      "name": "totalPointsPerGame",
-      "displayValue": "30.8",
-      "label": "Points Per Game"
+      "name": "firstDowns",
+      "displayValue": "4",
+      "value": 4,
+      "label": "1st Downs"
      },
      {
-      "name": "yardsPerGame",
-      "displayValue": "409.7",
+      "name": "thirdDownEff",
+      "displayValue": "1-3",
+      "value": 0.3333333333,
+      "label": "3rd down efficiency"
+     },
+     {
+      "name": "fourthDownEff",
+      "displayValue": "0-1",
+      "value": 0,
+      "label": "4th down efficiency"
+     },
+     {
+      "name": "totalYards",
+      "displayValue": "82",
+      "value": "-",
       "label": "Total Yards"
      },
      {
-      "name": "passingYardsPerGame",
-      "displayValue": "302.4",
-      "label": "Yards Passing"
+      "name": "netPassingYards",
+      "displayValue": "69",
+      "value": 69,
+      "label": "Passing"
      },
      {
-      "name": "rushingYardsPerGame",
-      "displayValue": "107.4",
-      "label": "Yards Rushing"
+      "name": "completionAttempts",
+      "displayValue": "10/11",
+      "value": "-",
+      "label": "Comp/Att"
      },
      {
-      "name": "totalPointsPerGameAllowed",
-      "displayValue": "28.0",
-      "label": "Points Allowed Per Game"
+      "name": "yardsPerPass",
+      "displayValue": "6.3",
+      "value": 6.273,
+      "label": "Yards per pass"
      },
      {
-      "name": "yardsPerGameAllowed",
-      "displayValue": "410.3",
-      "label": "Yards Allowed"
+      "name": "rushingYards",
+      "displayValue": "13",
+      "value": 13,
+      "label": "Rushing"
      },
      {
-      "name": "passingYardsPerGameAllowed",
-      "displayValue": "276.1",
-      "label": "Pass Yards Allowed"
+      "name": "rushingAttempts",
+      "displayValue": "7",
+      "value": 7,
+      "label": "Rushing Attempts"
      },
      {
-      "name": "rushingYardsPerGameAllowed",
-      "displayValue": "134.2",
-      "label": "Rush Yards Allowed"
+      "name": "yardsPerRushAttempt",
+      "displayValue": "1.9",
+      "value": 1.857,
+      "label": "Yards per rush"
+     },
+     {
+      "name": "totalPenaltiesYards",
+      "displayValue": "1-5",
+      "value": "-",
+      "label": "Penalties"
+     },
+     {
+      "name": "turnovers",
+      "displayValue": "1",
+      "value": "-",
+      "label": "Turnovers"
+     },
+     {
+      "name": "fumblesLost",
+      "displayValue": "1",
+      "value": 1,
+      "label": "Fumbles lost"
+     },
+     {
+      "name": "interceptions",
+      "displayValue": "0",
+      "value": 0,
+      "label": "Interceptions thrown"
+     },
+     {
+      "name": "possessionTime",
+      "displayValue": " 8:41",
+      "value": 521,
+      "label": "Possession"
      }
     ],
     "displayOrder": 2,
@@ -2460,7 +2765,185 @@
    }
   ]
  },
- "winprobability": [],
+ "winprobability": [
+  [
+   0.487,
+   1
+  ],
+  [
+   0.497,
+   1
+  ],
+  [
+   0.46,
+   1
+  ],
+  [
+   0.447,
+   1
+  ],
+  [
+   0.442,
+   1
+  ],
+  [
+   0.388,
+   1
+  ],
+  [
+   0.397,
+   1
+  ],
+  [
+   0.355,
+   1
+  ],
+  [
+   0.362,
+   1
+  ],
+  [
+   0.359,
+   1
+  ],
+  [
+   0.335,
+   1
+  ],
+  [
+   0.315,
+   1
+  ],
+  [
+   0.313,
+   1
+  ],
+  [
+   0.316,
+   1
+  ],
+  [
+   0.329,
+   1
+  ],
+  [
+   0.356,
+   1
+  ],
+  [
+   0.352,
+   1
+  ],
+  [
+   0.36,
+   1
+  ],
+  [
+   0.366,
+   1
+  ],
+  [
+   0.345,
+   1
+  ],
+  [
+   0.387,
+   1
+  ],
+  [
+   0.397,
+   1
+  ],
+  [
+   0.41,
+   1
+  ],
+  [
+   0.394,
+   1
+  ],
+  [
+   0.401,
+   1
+  ],
+  [
+   0.461,
+   1
+  ],
+  [
+   0.473,
+   1
+  ],
+  [
+   0.37,
+   1
+  ],
+  [
+   0.351,
+   1
+  ],
+  [
+   0.351,
+   1
+  ],
+  [
+   0.315,
+   1
+  ],
+  [
+   0.332,
+   1
+  ],
+  [
+   0.348,
+   1
+  ],
+  [
+   0.363,
+   1
+  ],
+  [
+   0.421,
+   1
+  ],
+  [
+   0.419,
+   1
+  ],
+  [
+   0.419,
+   1
+  ],
+  [
+   0.395,
+   2
+  ],
+  [
+   0.372,
+   2
+  ],
+  [
+   0.324,
+   2
+  ],
+  [
+   0.348,
+   2
+  ],
+  [
+   0.362,
+   2
+  ]
+ ],
  "injuries": [],
- "scoringPlays": []
+ "scoringPlays": [
+  {
+   "period": 1,
+   "clock": "11:24",
+   "team": "55",
+   "text": "J. Likely run for 3 yds, for a TD (G. Rippa KICK)",
+   "away": 7,
+   "home": 0
+  }
+ ]
 }
